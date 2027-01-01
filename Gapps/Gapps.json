@@ -3,48 +3,56 @@
     "id": "AndroidAutoStub",
     "name": "AndroidAutoStub",
     "size": 1194799,
-    "sha256": "2564fe293af3a01a06af0af224c34aeade2f06ecb51c4d6cec11e143411949c8"
+    "sha256": "2564fe293af3a01a06af0af224c34aeade2f06ecb51c4d6cec11e143411949c8",
+    "partition": "product"
   },
   {
     "id": "CarrierServices",
     "name": "CarrierServices",
     "size": 2644383,
-    "sha256": "60e91dc7883deebc107c42e741f8952c694402c402821663bf323036a9c95424"
+    "sha256": "60e91dc7883deebc107c42e741f8952c694402c402821663bf323036a9c95424",
+    "partition": "product"
   },
   {
     "id": "GoogleRestore",
     "name": "GoogleRestore",
     "size": 4385636,
-    "sha256": "5c30d3baf475dba46b5bff8dbcb58266ab744b178362f1c1239739af14a9dc9c"
+    "sha256": "5c30d3baf475dba46b5bff8dbcb58266ab744b178362f1c1239739af14a9dc9c",
+    "partition": "product"
   },
   {
     "id": "GoogleTTS",
     "name": "GoogleTTS",
     "size": 31399896,
-    "sha256": "ba9922c008392719c4de21a01c95d635b0ab1acb9bfe4759ea675d01d44da529"
+    "sha256": "ba9922c008392719c4de21a01c95d635b0ab1acb9bfe4759ea675d01d44da529",
+    "partition": "product"
   },
   {
     "id": "LocationHistory",
     "name": "LocationHistory",
     "size": 708276,
-    "sha256": "5aa6bb64f4b1d24a07f39611ab2b676d441b78abd026722cc5a67dbf020f6ee1"
+    "sha256": "5aa6bb64f4b1d24a07f39611ab2b676d441b78abd026722cc5a67dbf020f6ee1",
+    "partition": "product"
   },
   {
     "id": "Phonesky",
     "name": "Phonesky",
     "size": 26903469,
-    "sha256": "4ca8db94e7502a5f6958c71f0dba9d341dd80e62615a689bd321a6b9edc9157b"
+    "sha256": "4ca8db94e7502a5f6958c71f0dba9d341dd80e62615a689bd321a6b9edc9157b",
+    "partition": "product"
   },
   {
     "id": "SetupWizard",
     "name": "SetupWizard",
     "size": 4284028,
-    "sha256": "e7d025438ed3e4ce30ddcceb09579e32f64908c1b67136dd2f175023d33c3fd7"
+    "sha256": "e7d025438ed3e4ce30ddcceb09579e32f64908c1b67136dd2f175023d33c3fd7",
+    "partition": "system_ext"
   },
   {
     "id": "Velvet",
     "name": "Velvet",
     "size": 132869556,
-    "sha256": "49ff8ca97464bd6a40a6036075dae375a1f726c1d6cf1541cbd3a70d0c101c6d"
+    "sha256": "49ff8ca97464bd6a40a6036075dae375a1f726c1d6cf1541cbd3a70d0c101c6d",
+    "partition": "product"
   }
 ]
