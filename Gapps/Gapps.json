@@ -2,57 +2,57 @@
   {
     "id": "AndroidAutoStub",
     "name": "AndroidAutoStub",
-    "size": 1194799,
-    "sha256": "2564fe293af3a01a06af0af224c34aeade2f06ecb51c4d6cec11e143411949c8",
+    "size": 1194813,
+    "sha256": "4ec18d05e56810c173c670c1064387e601288521848c8dbbd9cc28b96e8af70e",
     "partition": "product"
   },
   {
     "id": "CarrierServices",
     "name": "CarrierServices",
-    "size": 2644383,
-    "sha256": "60e91dc7883deebc107c42e741f8952c694402c402821663bf323036a9c95424",
+    "size": 2644394,
+    "sha256": "8bb55b6c6f3e4819c7d887ef25067be3d47071d5cf528d1d7c56609b914784fe",
     "partition": "product"
   },
   {
     "id": "GoogleRestore",
     "name": "GoogleRestore",
-    "size": 4385636,
-    "sha256": "5c30d3baf475dba46b5bff8dbcb58266ab744b178362f1c1239739af14a9dc9c",
+    "size": 4385646,
+    "sha256": "b0b9958341b2f0cd56632c9d8f35ae8a7febb9f4106c49298ae939c76cab4922",
     "partition": "product"
   },
   {
     "id": "GoogleTTS",
     "name": "GoogleTTS",
-    "size": 31399896,
-    "sha256": "ba9922c008392719c4de21a01c95d635b0ab1acb9bfe4759ea675d01d44da529",
+    "size": 31495326,
+    "sha256": "78c325213b1e4b4832b126f2ec53a5e75899621ca41083da40e57d911e15daa7",
     "partition": "product"
   },
   {
     "id": "LocationHistory",
     "name": "LocationHistory",
-    "size": 708276,
-    "sha256": "5aa6bb64f4b1d24a07f39611ab2b676d441b78abd026722cc5a67dbf020f6ee1",
+    "size": 710434,
+    "sha256": "2222d7ccc4fc8db0ee7fb754ef221a35d500c2de43f9a94e68f113753df89946",
     "partition": "product"
   },
   {
     "id": "Phonesky",
     "name": "Google Play",
-    "size": 26903469,
-    "sha256": "4ca8db94e7502a5f6958c71f0dba9d341dd80e62615a689bd321a6b9edc9157b",
+    "size": 26903490,
+    "sha256": "496c550e37a07bdaff3c7b969c89c196d03752978978b410dcf7ab6329f34106",
     "partition": "product"
   },
   {
     "id": "SetupWizard",
     "name": "SetupWizard",
-    "size": 4284028,
-    "sha256": "e7d025438ed3e4ce30ddcceb09579e32f64908c1b67136dd2f175023d33c3fd7",
+    "size": 4280472,
+    "sha256": "19a54caae2683c2ca2b8868c859dc91cd28cce0121eee653565089680cf2475e",
     "partition": "system_ext"
   },
   {
     "id": "Velvet",
     "name": "Google App and Gemini",
-    "size": 132869556,
-    "sha256": "49ff8ca97464bd6a40a6036075dae375a1f726c1d6cf1541cbd3a70d0c101c6d",
+    "size": 132869564,
+    "sha256": "aa321693ce5b88d47c7702278cf2bba3e65289d3e565113513625c1c3aae04d1",
     "partition": "product"
   }
 ]
