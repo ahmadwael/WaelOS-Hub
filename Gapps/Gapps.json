@@ -36,7 +36,7 @@
   },
   {
     "id": "Phonesky",
-    "name": "Phonesky",
+    "name": "Google Play",
     "size": 26903469,
     "sha256": "4ca8db94e7502a5f6958c71f0dba9d341dd80e62615a689bd321a6b9edc9157b",
     "partition": "product"
@@ -50,7 +50,7 @@
   },
   {
     "id": "Velvet",
-    "name": "Velvet",
+    "name": "Google App and Gemini",
     "size": 132869556,
     "sha256": "49ff8ca97464bd6a40a6036075dae375a1f726c1d6cf1541cbd3a70d0c101c6d",
     "partition": "product"
