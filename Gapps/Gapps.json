@@ -46,7 +46,8 @@
     "name": "SetupWizard",
     "size": 4280472,
     "sha256": "19a54caae2683c2ca2b8868c859dc91cd28cce0121eee653565089680cf2475e",
-    "partition": "system_ext"
+    "partition": "system_ext",
+    "hidden": true
   },
   {
     "id": "Velvet",
