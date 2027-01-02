@@ -31,8 +31,8 @@
     "id": "MIUIFrequentPhrase",
     "name": "MIUIFrequentPhrase",
     "partition": "product_app",
-    "size": 2319265,
-    "sha256": "e71a6f847c32828bed80a2ab6c90765ab260fdf0949ca188948cd23886084594"
+    "size": 2178908,
+    "sha256": "7b6b1bcb73692d05b11c68815699d184534ff580ab8d7dadab064af08d903f14"
   },
   {
     "id": "ThemesStub",
